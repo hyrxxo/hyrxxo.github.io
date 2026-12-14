@@ -5,7 +5,7 @@ A planner for the Roblox game **Miner's Haven**, in one HTML file. Nothing to in
 ## Use it
 
 - **Online:** open the GitHub Pages link for this repository.
-- **On your computer:** download `MHIM.html` and open it in your browser (Chrome, Edge or Firefox).
+- **On your computer:** download `index.html` and open it in your browser (Chrome, Edge or Firefox).
 
 ## What's inside
 
