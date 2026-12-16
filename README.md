@@ -20,6 +20,10 @@ It works right in your browser, with no account. You don't have to install anyth
 
 Your setups, inventory and settings are saved in your own browser, and only you can see them. Nothing is uploaded.
 
+## Found a bug?
+
+DM **@hyrxx.** on Discord, or @ them in the **MH100** Discord server. A screenshot and what you were doing helps a lot.
+
 ## Credits
 
 - **z3pic:** the Miner's Haven MPU knowledgebase ([z3pic.github.io](https://z3pic.github.io/)) and its GitHub project ([github.com/z3pic](https://github.com/z3pic)), which MHIM is built on.
