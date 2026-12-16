@@ -1,23 +1,24 @@
 # MHIM · Miners Haven Item Manager
 
-A planner for the Roblox game **Miner's Haven**, in one HTML file. Nothing to install and no account.
+A planner for the Roblox game **Miner's Haven**.
 
-## Use it
+## ▶ Open it: **[hyrxxo.github.io](https://hyrxxo.github.io/)**
 
-- **Online:** open the GitHub Pages link for this repository.
-- **On your computer:** download `index.html` and open it in your browser (Chrome, Edge or Firefox).
+It works right in your browser, with no account. You don't have to install anything. The site's **About** page explains how to use it.
+
+**Optional:** to use MHIM without internet, click the download arrow at the top of the sidebar (or **Download MHIM.html** on the Welcome or About page). It saves the whole planner as one file you can open in Chrome, Edge or Firefox.
 
 ## What's inside
 
 - **Items:** every upgrader with its MPU, size and multiplier. You can filter, sort and compare them.
 - **Setup:** press + on items and portables. The bar at the bottom adds up MPU, multiplier and length.
 - **All items:** every item in the game with its tier and Item Mastery progress.
-- **Inventory:** add what you own with **+ Add item**, **Paste a list**, or **Import screenshots**. To import, take screenshots of your inventory in the game while you scroll, then drop them in. MHIM reads every item and amount, and you check the list before adding.
+- **Inventory:** add what you own by hand, paste a list, or import screenshots of your in-game inventory.
 - **Shinies:** a checklist of every shiny, with rarities, decimals and events.
 - **Goals:** targets that fill in from your inventory and shinies.
 - **Also:** Events, Ore properties, Tricks, Portables, Droppers & Furnaces, Suffixes, Survivability, Dragon Cannon and a calculator.
 
-Your setups, inventory and settings are saved in your own browser. To move them to another device, use **About → Backup and restore**.
+Your setups, inventory and settings are saved in your own browser, and only you can see them. Nothing is uploaded.
 
 ## Credits
 
